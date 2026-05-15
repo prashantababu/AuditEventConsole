@@ -1,0 +1,43 @@
+<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.Master.cs" Inherits="AuditEventConsole.SiteMaster" %>
+<!DOCTYPE html>
+<html lang="en">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Audit Event Console</title>
+    <link rel="stylesheet" href="Styles/site.css" />
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server" />
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <h1>&#128274; Audit Event Console</h1>
+        </div>
+    </header>
+
+    <main class="container">
+        <form id="mainForm" runat="server">
+            <asp:ScriptManager ID="ScriptManager1" runat="server" />
+            <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+        </form>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <span>Audit Event Console &mdash; UTC clock: <span id="utcClock"></span></span>
+        </div>
+    </footer>
+
+    <!-- jQuery from CDN with a local fallback stub -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+            integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+            crossorigin="anonymous"></script>
+    <script>
+        if (typeof jQuery === 'undefined') {
+            document.write('<script src="Scripts/jquery-3.7.0.min.js"><\/script>');
+        }
+    </script>
+    <script src="Scripts/site.js"></script>
+    <asp:ContentPlaceHolder ID="FooterScripts" runat="server" />
+</body>
+</html>

@@ -1,0 +1,67 @@
+# ============================================================
+# Visual Studio / .NET artefacts
+# ============================================================
+
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio local cache & user-specific files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Restored NuGet packages
+packages/
+*.nupkg
+
+# Compiled binaries / debug symbols / build caches
+*.dll
+*.pdb
+*.exe
+*.cache
+*.ilk
+*.lib
+*.obj
+*.tlog
+*.log
+
+# ReSharper / Rider / other IDE caches
+_ReSharper*/
+*.DotSettings.user
+.idea/
+
+# Test results / coverage
+[Tt]est[Rr]esult*/
+*.coverage
+*.coveragexml
+
+# Publish / deployment artefacts
+[Pp]ublish/
+*.[Pp]ublish.xml
+*.azurePubxml
+PublishScripts/
+
+# ============================================================
+# Application runtime files
+# ============================================================
+
+# Audit log written at runtime (folder kept via .gitkeep)
+AuditEventConsole/App_Data/*.log
+
+# ============================================================
+# OS / editor noise
+# ============================================================
+
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+*~
