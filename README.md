@@ -8,6 +8,26 @@ that exposes its operations through stored procedures.
 
 ---
 
+> ## ⚠️ **IMPORTANT — Read Before Running**
+>
+> **Once the solution is downloaded to your local system, do the following three things before running the application:**
+>
+> **1. Update the SQL connection string** in `AuditEventConsole/Web.config` so that the **Data Source**, **Initial Catalog (DB name)**, and credentials (**User ID / Password**, or **Integrated Security**) match your SQL Server instance:
+>
+> ```xml
+> <add name="AuditEventDb"
+>      connectionString="Data Source=(localdb)\MSSQLLocalDB;Initial Catalog=AuditEventDb;Integrated Security=True;TrustServerCertificate=True;Connect Timeout=30;"
+>      providerName="System.Data.SqlClient" />
+> ```
+>
+> **2. Set the startup project** — in Solution Explorer, right-click the **`AuditEventConsole`** project and choose **Set as Startup Project**.
+>
+> **3. Set the start page** — in Solution Explorer, right-click **`AuditConsole.aspx`** and choose **Set as Start Page**.
+>
+> After completing these three steps, **build the solution and press F5** to run the application.
+
+---
+
 ## Features
 
 - **Log a new audit event** — capture the occurrence time (UTC), an
